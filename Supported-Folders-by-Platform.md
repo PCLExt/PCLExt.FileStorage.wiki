@@ -10,5 +10,5 @@
 |VideosRootFolder    |✓|✓|✗|✓|✓|✓|
 |ApplicatonRootFolder|✓|✓|✓|✗|✓\*\*|✓|
 
-\* UWP can provide in some condisions access to Documents folder.  
+\* UWP can provide in some conditions access to Documents folder.  
 \*\* iOS's Application Bundle is readonly.  
